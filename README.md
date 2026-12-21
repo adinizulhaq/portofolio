@@ -1,5 +1,3 @@
-# portonew
-website portofolio baru 
 # 🌐 Website Portofolio — Adin Izulhaq
 
 Repositori ini berisi kode sumber untuk **website portofolio pribadi** yang menampilkan profil, keahlian, proyek, serta informasi kontak dan CV.
